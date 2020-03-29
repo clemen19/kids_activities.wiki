@@ -57,7 +57,7 @@ The first thing you need to do is measure the room, a quick sketch of the room w
 
 Here’s a sketch of my living room. Notice my lines are not straight and it not to scale, and I have empty dimension lines. I’ll fill those in by using a tape measure to measure each set of dimension lines on my paper.
 
-![Living room sketch with empty dimension lines](arch_symbols/living_room_sketch_.jpg)
+![Living room sketch with empty dimension lines](arch_symbols/living_room_sketch.jpg)
 
 Here's the same picture now with dimensions
 
@@ -75,7 +75,7 @@ There’ also lots more you can put in a floor plan like furniture, electrical, 
 
 Here’s the same room again showing where my light switches ($ looking things), lights in the ceiling (circles with 4 lines coming out), and outlets (circles with two lines coming out) are located. It also shows how the lights and switches are wired (dotted lines).
 
-![living_room_electrical](arch_symbols/living_room_scale_electrical.jpg)
+![living_room_electrical](arch_symbols/living_room_scale_electric.jpg)
 
 This is how you draw a floor plan, nearly all drafting today is done on a computer and there are many app’s and websites where you can design your own floor plans. Some are free, and professional programs can cost thousands of dollars. You can ask a parent to help you find one if you want to make you floor plan on a computer instead of paper.
 
